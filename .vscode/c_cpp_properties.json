@@ -1,0 +1,28 @@
+{
+  "configurations": [
+    {
+      "name": "BK3231S (arm-none-eabi)",
+      "compilerPath": "D:/working/vscode-workspace/stm32-fly/tools/arm-gnu-toolchain/arm-gnu-toolchain-13.2.Rel1-mingw-w64-i686-arm-none-eabi/bin/arm-none-eabi-gcc.exe",
+      "compilerArgs": [
+        "-march=ARMv5TE",
+        "-fshort-wchar"
+      ],
+      "includePath": [
+        "${workspaceFolder}/include/**",
+        "${workspaceFolder}/src/**"
+      ],
+      "defines": [
+        "__USE_INLINES__"
+      ],
+      "cStandard": "gnu17",
+      "intelliSenseMode": "gcc-arm",
+      "browse": {
+        "path": [
+          "${workspaceFolder}"
+        ],
+        "limitSymbolsToIncludedHeaders": true
+      }
+    }
+  ],
+  "version": 4
+}

@@ -1,0 +1,11 @@
+{
+  "cmake.useCMakePresets": "always",
+  "cmake.configureOnOpen": true,
+  "C_Cpp.default.compilerPath": "D:/working/vscode-workspace/stm32-fly/tools/arm-gnu-toolchain/arm-gnu-toolchain-13.2.Rel1-mingw-w64-i686-arm-none-eabi/bin/arm-none-eabi-gcc.exe",
+  "files.associations": {
+    "*.h": "c"
+  },
+  "search.exclude": {
+    "build": true
+  }
+}

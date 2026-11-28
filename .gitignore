@@ -1,0 +1,9 @@
+# CMake / Ninja build tree
+/build/
+
+# Build and configure logs
+*.log
+
+# Python bytecode (prepare_image.py)
+__pycache__/
+*.pyc
